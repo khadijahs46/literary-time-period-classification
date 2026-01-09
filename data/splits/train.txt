@@ -1,0 +1,13 @@
+data/raw/pre1900s/pride_and_prejudice.txt   pre1900
+data/raw/pre1900s/sense_and_sensibility.txt pre1900
+data/raw/pre1900s/north_and_south.txt   pre1900
+data/raw/pre1900s/great_expectations.txt    pre1900
+data/raw/pre1900s/middlemarch.txt   pre1900
+data/raw/pre1900s/frankenstein.txt  pre1900
+
+data/raw/post1900s/sons_and_lovers.txt  post1900
+data/raw/post1900s/the_good_soldier.txt post1900
+data/raw/post1900s/women_in_love.txt    post1900
+data/raw/post1900s/howards_end.txt  post1900
+data/raw/post1900s/dubliners.txt    post1900
+data/raw/post1900s/a_gentleman_of_leisure.txt   post1900

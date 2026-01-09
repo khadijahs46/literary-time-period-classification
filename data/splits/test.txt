@@ -1,0 +1,5 @@
+data/raw/pre1900s/wuthering_heights.txt pre1900
+data/raw/pre1900s/emma.txt  pre1900
+
+data/raw/post1900s/mrs_dalloway.txt post1900
+data/raw/post1900s/the_mysterious_affair_at_styles.txt  post1900

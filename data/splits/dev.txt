@@ -1,0 +1,5 @@
+data/raw/pre1900s/oliver_twist.txt  pre1900
+data/raw/pre1900s/northanger_abbey.txt  pre1900
+
+data/raw/post1900s/a_portrait.txt   post1900
+data/raw/post1900s/a_passage_to_india.txt   post1900

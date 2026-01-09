@@ -1,0 +1,27 @@
+# ---- Python / VS Code ----
+__pycache__/
+*.py[cod]
+*.pkl
+*.log
+.ipynb_checkpoints/
+.vscode/
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+ENV/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Data (keep splits + metadata, ignore heavy/generated) ----
+data/raw/
+data/dataset/
+
+# ---- Model artifacts / outputs ----
+models/
+outputs/
+results/
+checkpoints/
